@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "399424459342",
+    "project_id": "lab-3-e0d54",
+    "storage_bucket": "lab-3-e0d54.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399424459342:android:e8038d58f70072328aa91f",
+        "android_client_info": {
+          "package_name": "com.example.lab_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPj32TQT5z93bfRIJC-b_nTY9SjORsp6g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
